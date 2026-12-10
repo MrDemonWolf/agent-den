@@ -18,7 +18,7 @@ codex plugin add <plugin>@mrdemonwolf
 
 | Plugin | Version | Kind | Description | Gemini CLI |
 | ------ | ------- | ---- | ----------- | ---------- |
-| `divi-mcp` | 0.4.0 | MCP server | Edit Divi 5 WordPress pages as a tree, with version-checked writes and automatic snapshots. | `gemini extensions install https://github.com/MrDemonWolf/divi-mcp` |
+| `divi-mcp` | 0.5.0 | MCP server | Edit Divi 5 WordPress pages as a tree, with version-checked writes and automatic snapshots. | `gemini extensions install https://github.com/MrDemonWolf/divi-mcp` |
 | `mrdw-skills` | 1.0.0 | 7 skills | Brand guidelines, OG images, YouTube production, UI/UX review, launch checks, handoffs and wolf-themed test URLs. | — |
 
 ## Documentation Site
