@@ -10,7 +10,7 @@
       "name": "divi-mcp",
       "source": { "source": "git-subdir", "url": "https://github.com/MrDemonWolf/divi-mcp.git", "path": "plugin" },
       "description": "Edit Divi 5 WordPress pages as a tree, with version-checked writes and automatic snapshots.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "author": { "name": "MrDemonWolf, Inc." },
       "homepage": "https://github.com/MrDemonWolf/divi-mcp",
       "license": "MIT",
