@@ -1,0 +1,8 @@
+{
+  "divi-mcp": {
+    "mcp": true,
+    "gemini": "https://github.com/MrDemonWolf/divi-mcp",
+    "requires": "A WordPress site running Divi 5 with the MCP Bridge for Divi plugin active.",
+    "setup": "Create an Application Password in WP Admin → Users → Profile, save it in your keychain, and list the site in ~/.config/divi-mcp/sites.json. Until then the plugin shows one tool, divi_setup, with the exact steps."
+  }
+}

@@ -1,0 +1,8 @@
+_site/
+dist/
+node_modules/
+.astro/
+.DS_Store
+
+# Claude Code
+.claude

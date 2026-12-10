@@ -1,0 +1,80 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadCatalog, MARKETPLACE, REPO } from "../lib/catalog.mjs";
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const cat = loadCatalog(process.cwd());
+const skillCount = cat.plugins.reduce((n, p) => n + p.skills.length, 0);
+
+const copyIcon = `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`;
+const addCommands = [
+  { tool: "Claude Code", cmd: `claude plugin marketplace add ${REPO}` },
+  { tool: "Codex", cmd: `codex plugin marketplace add ${REPO}` },
+];
+---
+<Base
+  title="Agent Den - AI Agent Plugins by MrDemonWolf, Inc."
+  description="A plugin marketplace for Claude Code and Codex by MrDemonWolf, Inc.: MCP servers and skills you install with one command."
+>
+  <!-- Hero -->
+  <section id="main" class="bg-[var(--hero-gradient)] border-b border-[var(--card-border)] py-20 px-6 text-center transition-[background,border-color] duration-200 ease-in-out max-sm:py-12 max-sm:px-4">
+    <h1 class="text-[2.75rem] mb-3 tracking-tight max-sm:text-[1.875rem]">Agent <span class="text-[var(--link)] font-semibold">Den</span></h1>
+    <p class="text-lg text-[var(--text-muted)] mb-8 max-w-[520px] mx-auto max-sm:text-base">A plugin marketplace for Claude Code and Codex by MrDemonWolf, Inc. Add it once, then install anything below.</p>
+    <div class="flex flex-col items-center gap-3">
+      {addCommands.map((a) => (
+        <div class="inline-flex items-center gap-3 bg-[var(--code-bg)] border border-[var(--code-border)] rounded-md px-4 py-3 font-mono text-[0.9rem] text-[var(--text)] shadow-[var(--shadow)] max-w-full max-sm:text-[0.78rem]">
+          <span class="font-sans text-[0.75rem] font-semibold uppercase tracking-wide text-[var(--text-muted)] w-[92px] text-left shrink-0 max-sm:hidden">{a.tool}</span>
+          <code class="select-all overflow-x-auto whitespace-nowrap">{a.cmd}</code>
+          <button type="button" class="copy-sm inline-flex items-center justify-center w-7 h-7 border-none rounded-sm bg-accent text-navy cursor-pointer shrink-0 hover:bg-accent-hover" data-copy={a.cmd} aria-label={`Copy ${a.tool} command`} set:html={copyIcon} />
+        </div>
+      ))}
+    </div>
+    <div class="mt-7 flex items-center justify-center gap-3 text-[0.9rem] text-[var(--text-muted)]">
+      <a href="#plugins-section" class="font-semibold text-[var(--link)]">{cat.plugins.length} plugins</a>
+      <span class="text-[var(--card-border)]">&middot;</span>
+      <span class="font-semibold">{skillCount} skills</span>
+    </div>
+  </section>
+
+  <!-- How to Use -->
+  <section class="max-w-[1080px] mx-auto py-16 px-6 max-sm:py-10 max-sm:px-4">
+    <h2 class="text-[1.75rem] mb-2 tracking-tight max-sm:text-[1.375rem]">How to Use</h2>
+    <p class="text-[var(--text-muted)] mb-8 text-base">Same three steps in Claude Code and Codex.</p>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-5 max-sm:grid-cols-1">
+      {[
+        ["Add the Den", "Register the marketplace once.", `claude plugin marketplace add ${REPO}`],
+        ["Install a Plugin", "Pick anything from the list below.", `claude plugin install <plugin>@${MARKETPLACE}`],
+        ["Stay Updated", "Pull the latest catalog and versions.", `claude plugin marketplace update ${MARKETPLACE}`],
+      ].map(([title, text, cmd], i) => (
+        <div class="bg-[var(--card-bg)] border border-[var(--card-border)] rounded-md p-6 transition-all duration-200 ease-in-out hover:border-accent hover:shadow-[var(--shadow)]">
+          <div class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-brand text-white text-[0.8rem] font-bold mb-3">{i + 1}</div>
+          <h3 class="text-base font-semibold mb-2">{title}</h3>
+          <p class="text-[var(--text-muted)] text-[0.9rem] mb-3">{text}</p>
+          <code class="block bg-[var(--code-bg)] border border-[var(--code-border)] rounded-sm px-3 py-2 font-mono text-[0.8rem] text-[var(--link)] overflow-x-auto whitespace-nowrap">{cmd}</code>
+        </div>
+      ))}
+    </div>
+    <p class="text-[var(--text-muted)] text-[0.85rem] mt-4">In Codex, use <code class="font-mono">codex plugin add</code> and <code class="font-mono">codex plugin marketplace upgrade</code>. Gemini CLI has no marketplace format, so plugins that support it show a direct install command on their page.</p>
+  </section>
+
+  <!-- Plugins -->
+  <section class="max-w-[1080px] mx-auto py-16 px-6 border-t border-[var(--card-border)] max-sm:py-10 max-sm:px-4 scroll-mt-20" id="plugins-section">
+    <h2 class="text-[1.75rem] mb-2 tracking-tight max-sm:text-[1.375rem]">Plugins</h2>
+    <p class="text-[var(--text-muted)] mb-8 text-base">MCP servers and skill packs in the Den.</p>
+    <div class="table-wrap bg-[var(--card-bg)] border border-[var(--card-border)] rounded-md overflow-hidden shadow-[var(--shadow)] max-sm:rounded-none max-sm:border-x-0">
+      <table>
+        <thead><tr><th>Name</th><th>Version</th><th>Description</th><th>Works with</th></tr></thead>
+        <tbody>
+          {cat.plugins.map((p) => (
+            <tr>
+              <td data-label="Name"><a href={`${base}/plugins/${p.name}/`} class="font-semibold text-[var(--link)]">{p.name}</a><div class="text-[0.75rem] text-[var(--text-muted)]">{p.kind}{p.skills.length ? ` · ${p.skills.length} skills` : ""}</div></td>
+              <td data-label="Version"><span class="font-mono text-[0.8rem] bg-accent-subtle text-[var(--link)] px-2 py-0.5 rounded-xl whitespace-nowrap">v{p.version}</span></td>
+              <td data-label="Description">{p.description}</td>
+              <td data-label="Works with" class="text-[0.85rem] whitespace-nowrap">{["Claude Code", p.codex && "Codex", p.gemini && "Gemini CLI"].filter(Boolean).join(" · ")}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</Base>

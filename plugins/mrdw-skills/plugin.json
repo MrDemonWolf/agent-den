@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mrdw-skills",
+  "version": "1.0.0",
+  "description": "MrDemonWolf skills: brand guidelines, OG images, YouTube production, UI/UX review, launch checks, handoffs and wolf-themed test URLs.",
+  "author": { "name": "MrDemonWolf, Inc.", "url": "https://mrdemonwolf.com" },
+  "homepage": "https://github.com/MrDemonWolf/agent-den",
+  "repository": "https://github.com/MrDemonWolf/agent-den",
+  "license": "MIT",
+  "keywords": ["skills", "branding", "youtube", "ux", "launch"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MrDemonWolf Skills",
+        "shortDescription": "Brand, content and launch skills",
+        "longDescription": "Seven MrDemonWolf workflows: brand guidelines, OG images, YouTube production, UI/UX review, pre-launch security and legal checks, handoff notes and wolf-themed demo URLs.",
+        "developerName": "MrDemonWolf, Inc.",
+        "category": "Productivity",
+        "brandColor": "#0A1633",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "websiteURL": "https://github.com/MrDemonWolf/agent-den"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "mrdw-skills",
+  "version": "1.0.0",
+  "description": "MrDemonWolf skills: brand guidelines, OG images, YouTube production, UI/UX review, launch checks, handoffs and wolf-themed test URLs.",
+  "author": {
+    "name": "MrDemonWolf, Inc.",
+    "url": "https://mrdemonwolf.com"
+  },
+  "homepage": "https://github.com/MrDemonWolf/agent-den",
+  "repository": "https://github.com/MrDemonWolf/agent-den",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "branding",
+    "youtube",
+    "ux",
+    "launch"
+  ]
+}
