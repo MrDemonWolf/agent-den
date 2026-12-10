@@ -35,7 +35,7 @@ site on GitHub Pages. Modeled on `../homebrew-den` (same site look and CI shape)
 - Site tokens in `src/styles/global.css` mirror that palette and type
   (Montserrat 500 headings, Roboto body, JetBrains Mono). Sky Blue fills take
   navy text, never white.
-- Brand artwork is © Nathanial Henniges, all rights reserved, and is excluded
+- Brand artwork is © 2026 MrDemonWolf, Inc., all rights reserved, and is excluded
   from the MIT license (see `LICENSE`). Keep that notice when adding art.
 
 ## Checks

@@ -52,4 +52,4 @@ Plugins with their own repo (like `divi-mcp`) are referenced by Git URL and subf
 
 ## License
 
-MIT © MrDemonWolf, Inc., except brand assets. The MrDemonWolf name, logos and mascot artwork are © Nathanial Henniges, all rights reserved, and are not covered by the MIT license (see [LICENSE](LICENSE); request permission through the [contact page](https://www.mrdemonwolf.com/contact/)). Individual plugins carry their own license; see each plugin's page.
+MIT © MrDemonWolf, Inc., except brand assets. The MrDemonWolf name, logos and mascot artwork are © 2026 MrDemonWolf, Inc., all rights reserved, and are not covered by the MIT license (see [LICENSE](LICENSE); request permission through the [contact page](https://www.mrdemonwolf.com/contact/)). Individual plugins carry their own license; see each plugin's page.

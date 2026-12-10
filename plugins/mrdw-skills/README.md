@@ -33,4 +33,4 @@ Skills are instructions only. They run inside your agent and send nothing to MrD
 MIT, except:
 
 - `mrdw-brand-guidelines` adapts Anthropic's Apache-2.0 brand-guidelines skill and keeps its `LICENSE.txt`.
-- Brand artwork (logos, mascot images, `assets/icon.png`) is © Nathanial Henniges, all rights reserved, and not covered by the MIT license.
+- Brand artwork (logos, mascot images, `assets/icon.png`) is © 2026 MrDemonWolf, Inc., all rights reserved, and not covered by the MIT license.
