@@ -10,7 +10,7 @@ PKG="$SRC/packages/claude"
 [[ -d $PKG ]] || { echo "No skill packages at $PKG" >&2; exit 1; }
 
 # Only skills MrDemonWolf wrote. mrdw-humanizer is Siqi Chen's (MIT) and stays out.
-SKILLS=(mrdw-brand-guidelines mrdw-handoff mrdw-launch-check mrdw-og-image mrdw-random-wolf-url mrdw-uiux-review mrdw-youtube-producer)
+SKILLS=(mrdw-brand-guidelines mrdw-handoff mrdw-launch-check mrdw-og-image mrdw-random-wolf-url mrdw-social-post-planner mrdw-uiux-review mrdw-youtube-producer)
 
 OUT=plugins/mrdw-skills/skills
 rm -rf "$OUT" && mkdir -p "$OUT"

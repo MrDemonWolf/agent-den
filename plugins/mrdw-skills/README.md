@@ -1,12 +1,13 @@
 # MrDemonWolf Skills
 
-Seven MrDemonWolf workflows as one agent plugin for Claude Code and Codex.
+Eight MrDemonWolf workflows as one agent plugin for Claude Code and Codex.
 
 | Skill | What it does |
 |---|---|
 | `mrdw-brand-guidelines` | Applies MrDemonWolf brand assets, voice and design rules |
 | `mrdw-og-image` | Branded OG images for blog posts and portfolio projects |
 | `mrdw-youtube-producer` | Scripts, titles, descriptions and thumbnails for the channel |
+| `mrdw-social-post-planner` | Platform-specific social post drafts, tracked in a Notion planner |
 | `mrdw-uiux-review` | Evidence-backed usability and accessibility review |
 | `mrdw-launch-check` | 10 security and 20 legal checks before going live |
 | `mrdw-handoff` | Short continuation notes for another chat or agent |
