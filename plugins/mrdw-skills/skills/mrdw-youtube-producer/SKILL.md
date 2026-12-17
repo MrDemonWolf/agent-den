@@ -1,6 +1,6 @@
 ---
 name: mrdw-youtube-producer
-description: "Build and improve complete YouTube content packages for MrDemonWolf: scripts, titles, descriptions, tags, keywords, thumbnails and edit plans. Ask focused questions and adapt to Shorts or long-form."
+description: "Plan and package MrDemonWolf YouTube videos: scripts, titles, descriptions, thumbnails and upload handoffs for Shorts or long-form. One small section at a time."
 metadata:
   short-description: Practical video plans and upload handoffs
 ---
@@ -13,7 +13,7 @@ metadata:
 - Ask only questions that change the result. Otherwise make and label a reasonable assumption.
 - Add detail, templates, visuals, or approval steps only when they help or Nathanial asks.
 
-**Skill version:** 2026.12.10.1. Report the value from the installed file; matching version labels alone do not prove copies match.
+**Skill version:** 2026.12.17.2. Report the value from the installed file; matching version labels alone do not prove copies match.
 
 ## Automatic startup
 
@@ -22,6 +22,18 @@ Nathanial only needs to invoke this skill and describe his video idea. Do not re
 - On first use in a conversation, verify you can actually read this installed SKILL.md and the required references/brand-rules.md. Report the installed skill version in one short line. If either file is inaccessible, state that activation is blocked and stop content work; a skill chip, local copy or attached ZIP is not proof of installed-skill access. Do not invent a version or ask Nathanial to repeat his idea.
 - For a new video idea, recommend Short or Long-form with one short reason, then present one small, ADHD-friendly section at a time. Start with the brief and working title, then the script, then the remaining useful package. Let Nathanial approve or revise each section in plain language. If he explicitly requests the whole package at once, provide it together.
 - Keep unapproved drafts in chat. Find his existing YouTube Videos board and matching video card through available Notion tools; create a real-video card only after its title and type are approved. Save each approved section to that same card immediately, and return its link after a successful write. A real video used to evaluate this workflow remains real content; disposable tests/demos stay off the board. If Notion is unavailable, say so and retain the approved copy in chat.
+
+## Chat speed
+
+Work well at any ChatGPT speed; Nathanial mostly uses **Instant**. Every rule in this file applies at every speed. Do not change the flow based on a guess about which speed is running.
+
+- Read brand-rules.md once per conversation as part of the startup check. After that, open only the other references the current step needs.
+- Keep every honesty rule: no claimed saves, uploads, image checks or verification without tool success.
+- Try each approved Notion save right away. If a tool step fails or cannot finish in this reply, say in one line what is still unsaved, suggest Thinking for that step, and continue the rest.
+
+## Ask good questions
+
+Ask before drafting only when the answer changes the result. Ask at most three questions in one numbered list, each with your recommended answer, so Nathanial can reply "yes" or with a number. Good questions name a real choice: Short or Long-form, the viewer payoff, which footage or images already exist, the publish date and time, or which approved version to keep. Do not ask what the conversation, Notion card or supplied files already answer, and do not ask for approval sentence by sentence. While waiting, draft any part that does not depend on the answer.
 
 ## Read only what this task needs
 
@@ -33,11 +45,13 @@ Nathanial only needs to invoke this skill and describe his video idea. Do not re
 
 ## Work from the actual request
 
-Use the conversation and available project sources before asking questions. Ask only about missing information that changes the result; continue independent work. Recommend Short or Long-form from the idea. Do not require a named show, intake form, new recording or spoken script for an already finished music video.
+Use the conversation and available project sources before asking questions, and ask them as described in Ask good questions. Recommend Short or Long-form from the idea. Do not require a named show, intake form, new recording or spoken script for an already finished music video.
 
 For a new idea, draft the actual useful script/outline, one recommended title, video-specific description and thumbnail direction. Fit the structure to the format and intended viewer payoff. Supply concrete copy rather than a list of things Nathanial must write. Do not stretch a Short into long-form or invent achievements, footage, data or captions. Keep confidential work at a public-safe level.
 
 For an existing video or upload request, start with the minimal upload handoff; do not restart brainstorming, add alternative titles, produce a new script or demand new artwork. Preserve approved copy/artwork unless a change is requested. Social posts, pinned comments, chapters, keyword research notes and PDFs/ZIPs are optional supporting work, not required upload fields. Provide them when asked or materially useful and keep them separate from the upload checklist.
+
+Social posts belong to the Social Post Planner skill (`$mrdw-social-post-planner`). Hand them off to it, and on the video card only link to its planner records. If that skill is unavailable, give short platform-specific drafts in chat.
 
 Lead with the result and one next action. Use short headings and copyable blocks. Avoid repeating the whole workflow or asking for approval sentence by sentence. For new ideas, use the small-section startup flow by default; for an existing video or upload handoff, use one complete review checkpoint unless Nathanial requests sections.
 
@@ -101,6 +115,6 @@ Give Nathanial clickable **local Google Drive To Upload paths** for the video an
 
 ## Environment and completion
 
-Use only tools/resources actually available. Local file access, website access, installed-skill activation and successful external writes are different claims. When operating ChatGPT's website, use Chat with Extra High, never Work to bypass a missing skill. Tests/demos stay out of the real board and Drive.
+Use only tools/resources actually available. Local file access, website access, installed-skill activation and successful external writes are different claims. On ChatGPT's website, use Chat at any speed; never use Work to bypass a missing skill. Tests/demos stay out of the real board and Drive.
 
 Do not turn a capability failure into a fabricated success or repeated blind retry. State the actual blocker and continue independent authorized work. If Notion is unavailable, provide paste-ready approved copy without claiming it was saved. End with what changed, what was verified and the next unfinished action; include only material unchecked items.
