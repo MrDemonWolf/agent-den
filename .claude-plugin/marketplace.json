@@ -34,7 +34,7 @@
       "name": "mrdw-skills",
       "source": "./plugins/mrdw-skills",
       "description": "MrDemonWolf skills: brand guidelines, OG images, YouTube production, social post planning, UI/UX review, launch checks, handoffs and wolf-themed test URLs.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": {
         "name": "MrDemonWolf, Inc."
       },
