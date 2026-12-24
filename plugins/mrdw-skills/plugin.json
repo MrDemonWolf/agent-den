@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mrdw-skills",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "MrDemonWolf skills: brand guidelines, OG images, YouTube production, social post planning, UI/UX review, launch checks, handoffs and wolf-themed test URLs.",
   "author": { "name": "MrDemonWolf, Inc.", "url": "https://mrdemonwolf.com" },
   "homepage": "https://github.com/MrDemonWolf/agent-den",
