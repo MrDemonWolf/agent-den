@@ -1,0 +1,9 @@
+interface:
+  display_name: "Launch Review"
+  short_description: "Check launch risks and missing evidence"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.png"
+  brand_color: "#3AAEE3"
+  default_prompt: "Use $mrdw-launch-check to review the available release evidence and list the blockers first."
+policy:
+  allow_implicit_invocation: true

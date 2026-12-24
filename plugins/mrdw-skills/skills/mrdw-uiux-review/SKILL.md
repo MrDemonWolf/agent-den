@@ -1,19 +1,12 @@
 ---
 name: mrdw-uiux-review
-description: "Review MrDemonWolf or MrDemonWolf, Inc. screens and apps for concrete usability and accessibility issues. Separate observed evidence from assumptions."
+description: Review a screen, prototype, website or frontend for usability and accessibility issues. Rank fixes by impact.
 ---
 
-# MrDemonWolf UI/UX Review
+# Interface Review
 
-## ADHD-friendly response
+Identify the user’s task and inspect the supplied screen, code or live interface. If there is no artifact, ask for one. Say which states, viewport and input methods you checked.
 
-- Use short headings and small chunks. Lead with the result; show one next step when needed.
-- Ask only questions that change the result. Otherwise make and label a reasonable assumption.
-- Add detail, templates, visuals, or approval steps only when they help or Nathanial asks.
+Use the [review workflow](workflow.md) for reporting and the applicable parts of the [NN/g checklist](references/nng-checklist.md) for a detailed audit. Verify standards claims against current primary sources. Separate observations from hypotheses. A screenshot alone cannot establish keyboard behavior or responsive layout.
 
-When the preserved workflow conflicts with this entrypoint or current user and environment rules, follow this entrypoint and the active rules.
-
-Read workflow.md for the report format. Inspect supplied screenshots, prototypes, or live UI with available tools. State what input and states were actually reviewed.
-Use current primary sources for accessibility and platform requirements when available; mark current requirements unverified when research tools are unavailable. Static screenshots do not prove unseen behavior.
-Rate findings 0-4; report concrete trigger, impact, evidence, and practical fix. Cite sources for standards-based claims; NN/g references are optional when they add useful support. Prioritize blocking defects.
-Review does not authorize redesign. Separate observed issues, hypotheses, and checks needing device/live access.
+Lead with the most important issue. Give a severity from 0 to 4, location, evidence, user impact, practical fix and way to check it. If no issues are evident, state the checks still needed. Keep review separate from implementation.

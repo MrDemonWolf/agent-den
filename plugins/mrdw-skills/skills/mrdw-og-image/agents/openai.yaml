@@ -1,0 +1,9 @@
+interface:
+  display_name: "Link Preview Art"
+  short_description: "Design a blog or portfolio preview image"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.png"
+  brand_color: "#3AAEE3"
+  default_prompt: "Use $mrdw-og-image to design a link preview using my real title and approved image."
+policy:
+  allow_implicit_invocation: true

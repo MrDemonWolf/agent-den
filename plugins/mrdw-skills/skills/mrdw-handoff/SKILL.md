@@ -1,17 +1,17 @@
 ---
 name: mrdw-handoff
-description: "Create a concise continuation note for MrDemonWolf or MrDemonWolf, Inc. work when requested. Capture decisions, verified work, next step, and blockers; do not send it."
+description: Prepare a short, self-contained handoff to another conversation, person or coding agent when asked to transfer work.
 ---
 
-# MrDemonWolf Handoff
+# Project Handoff
 
-## ADHD-friendly response
+Write one paste-ready note for the recipient. Start with the next objective. Include only what helps someone continue.
 
-- Use short headings and small chunks. Lead with the result; show one next step when needed.
-- Ask only questions that change the result. Otherwise make and label a reasonable assumption.
-- Add detail, templates, visuals, or approval steps only when they help or Nathanial asks.
+- What changed and which decisions still apply.
+- What was checked, where it was checked and what remains uncertain.
+- Exact file paths or links. Add the branch, commit, worktree and local edits when verified and relevant.
+- Any blocker, then one concrete next action.
 
-Read the current conversation and any workspace material the user supplied or connected. Lead with the next objective. Return the handoff as Markdown in chat by default; create a file only when the user asks and a file-output tool is available.
-Include context, decisions, completed work and actual checks, next steps, blockers, and exact reference paths or URLs when available. Include branch, worktree, or dirty state only when the repository is attached or a connected tool actually exposed it. Reference existing specs and commits rather than duplicating them.
-Redact credentials and unnecessary private data. Mark assumptions and unverified steps.
-A handoff does not authorize archiving, moving worktrees, pushing, or messaging another chat. For a requested safe-to-archive handoff, inventory and durably preserve requested work before claiming safety.
+Use the current conversation and available sources. Mark assumptions. Keep private material out of an external handoff. Never include credentials.
+
+Return Markdown in chat unless a file was requested or a workspace specifies a destination. Before calling anything safe to archive, check that the requested work is durably saved. A handoff alone authorizes no sending, publishing, pushing, moving or cleanup.
