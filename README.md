@@ -1,29 +1,28 @@
 # Agent Den
 
-A plugin marketplace for [Claude Code](https://code.claude.com) and [Codex](https://developers.openai.com/codex) by [MrDemonWolf, Inc.](https://www.mrdemonwolf.com): MCP servers and skills you install with one command.
+A plugin marketplace for [Claude Code](https://code.claude.com) and [Codex](https://developers.openai.com/codex) featuring skills from [MrDemonWolf, Inc.](https://www.mrdemonwolf.com).
 
 ## Quick Start
 
 ```sh
 # Claude Code
 claude plugin marketplace add MrDemonWolf/agent-den
-claude plugin install <plugin>@mrdemonwolf
+claude plugin install mrdw-skills@mrdemonwolf
 
 # Codex
 codex plugin marketplace add MrDemonWolf/agent-den
-codex plugin add <plugin>@mrdemonwolf
+codex plugin add mrdw-skills@mrdemonwolf
 ```
 
 ## Available Plugins
 
-| Plugin | Version | Kind | Description | Gemini CLI |
-| ------ | ------- | ---- | ----------- | ---------- |
-| `divi-mcp` | 0.5.0 | MCP server | Edit Divi 5 WordPress pages as a tree, with version-checked writes and automatic snapshots. | `gemini extensions install https://github.com/MrDemonWolf/mcp-for-divi` |
-| `mrdw-skills` | 1.2.1 | 8 skills | Brand guidelines, OG images, YouTube production, social post planning, UI/UX review, launch checks, handoffs and wolf-themed test URLs. | — |
+| Plugin | Version | Kind | Description |
+| ------ | ------- | ---- | ----------- |
+| `mrdw-skills` | 1.2.1 | 8 skills | Brand guidelines, OG images, YouTube production, social post planning, UI/UX review, launch checks, handoffs and wolf-themed test URLs. |
 
 ## Documentation Site
 
-Browse the catalog at **[mrdemonwolf.github.io/agent-den](https://mrdemonwolf.github.io/agent-den/)**: install commands for each tool, setup notes, and every skill. It rebuilds on every push to `main`.
+Browse the catalog at **[mrdemonwolf.github.io/agent-den](https://mrdemonwolf.github.io/agent-den/)**: install commands for both tools and a list of included skills. It rebuilds on every push to `main`.
 
 ```sh
 npm install      # first time only
@@ -42,7 +41,7 @@ npm run validate # Claude Code's marketplace and plugin validator
 | `plugins/<name>/` | Plugins that live in this repo (`plugin.json`, `.claude-plugin/plugin.json`, `skills/`) |
 | `site.json` | Extra page info no marketplace format has a field for (Gemini install, setup notes) |
 
-Plugins with their own repo (like `divi-mcp`) are referenced by Git URL and subfolder, the same way a Homebrew formula points at a release.
+Reference plugins from other repositories by Git URL and subfolder.
 
 ## Adding a Plugin
 
