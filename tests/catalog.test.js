@@ -76,11 +76,15 @@ describe("catalog helpers", () => {
   });
 
   test("install commands use the marketplace id and add Gemini only when supported", () => {
-    const divi = cat.plugins.find((p) => p.name === "divi-mcp");
-    const tools = installCommands(divi).map((i) => i.tool);
-    expect(tools).toEqual(["Claude Code", "Codex", "Gemini CLI"]);
-    expect(installCommands(divi)[0].lines[1]).toBe(`claude plugin install divi-mcp@${MARKETPLACE}`);
     const skills = cat.plugins.find((p) => p.name === "mrdw-skills");
-    expect(installCommands(skills).map((i) => i.tool)).toEqual(["Claude Code", "Codex"]);
+    const commands = installCommands(skills);
+    expect(commands.map((i) => i.tool)).toEqual(["Claude Code", "Codex"]);
+    expect(commands[0].lines[1]).toBe(`claude plugin install mrdw-skills@${MARKETPLACE}`);
+    expect(commands[1].lines[1]).toBe(`codex plugin add mrdw-skills@${MARKETPLACE}`);
+    const gemini = "https://github.com/example/gemini-extension";
+    expect(installCommands({ ...skills, gemini }).at(-1)).toEqual({
+      tool: "Gemini CLI",
+      lines: [`gemini extensions install ${gemini}`],
+    });
   });
 });

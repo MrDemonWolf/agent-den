@@ -21,9 +21,7 @@ site on GitHub Pages. Modeled on `../homebrew-den` (same site look and CI shape)
 - **Only ship skills MrDemonWolf wrote.** `mrdw-humanizer` is Siqi Chen's (MIT)
   and stays out. Keep third-party license files (brand-guidelines' Apache
   LICENSE.txt) inside their skill.
-- **External plugins are referenced, not copied.** `divi-mcp` lives in
-  `MrDemonWolf/mcp-for-divi` under `plugin/`; bump its `version` in both
-  marketplace files when it releases.
+- Reference external plugins by Git URL and subfolder.
 - A plugin version change means: plugin manifests, both marketplace entries,
   and the README table.
 
